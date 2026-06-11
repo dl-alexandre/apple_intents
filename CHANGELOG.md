@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2026-06-10
+
+### Changed
+
+- Removed a redundant `with` clause in `AppleIntents.Privacy.validate/1` (behavior unchanged)
+- Added credo and dialyxir as dev/test dependencies; `mix credo --strict` is clean
+
 ## 0.1.0 — 2026-06-08
 
 ### Added
