@@ -6,7 +6,7 @@ Server-side App Intents fulfillment for Elixir — JWS verification, typed handl
 
 ```elixir
 def deps do
-  [{:apple_intents, "~> 0.1.0"}]
+  [{:apple_intents, "~> 0.1.2"}]
 end
 ```
 
