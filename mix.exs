@@ -30,17 +30,22 @@ defmodule AppleIntents.MixProject do
 
   defp deps do
     [
-      {:ecto, "~> 3.12"},
+      {:ecto, ">= 3.14.3 and < 4.0.0"},
       {:jason, "~> 1.4"},
-      {:jose, "~> 1.11"},
-      {:plug, "~> 1.14"},
-      {:req, "~> 0.5"},
+      {:jose, ">= 1.11.13 and < 2.0.0"},
+      {:plug, ">= 1.20.4 and < 2.0.0"},
+      {:req, ">= 0.6.1 and < 1.0.0"},
       {:x509, "~> 0.9"},
+      # Keep host lockfiles from retaining affected versions through Req, Ecto and Plug.
+      {:mint, "~> 1.12", runtime: false},
+      {:hpax, ">= 1.1.1 and < 2.0.0", runtime: false},
+      {:decimal, ">= 3.1.2 and < 4.0.0", runtime: false},
+      {:plug_crypto, ">= 2.2.1 and < 3.0.0", runtime: false},
       {:bypass, "~> 2.1", only: :test},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:ex_doc, "~> 0.34", only: :dev, runtime: false},
-      {:plug_cowboy, "~> 2.7", only: :test},
+      {:plug_cowboy, ">= 2.8.1 and < 3.0.0", only: :test},
       {:stream_data, "~> 1.1", only: :test}
     ]
   end

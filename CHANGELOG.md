@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Security
+
+- Require patched versions of the HTTP, signing, database and Plug dependencies.
+
 ## 0.1.1 — 2026-06-10
 
 ### Changed
