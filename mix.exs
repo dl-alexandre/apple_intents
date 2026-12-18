@@ -67,6 +67,7 @@ defmodule AppleIntents.MixProject do
     [
       main: "readme",
       extras: ["README.md", "CHANGELOG.md"],
+      source_ref: "v#{@version}",
       groups_for_modules: [
         Core: [
           AppleIntents.Fulfillment,
